@@ -1,0 +1,16 @@
+ROBO TWEAKS v2.0.0 — TERMS OF USE, PRIVACY POLICY & DISCLAIMER
+Copyright (c) 2026 ROBOTNINJA. All rights reserved.
+
+1. TERMS OF USE
+ROBO Tweaks is provided "AS IS" without warranty of any kind, express or implied. By installing or running ROBO Tweaks, you agree that you are solely responsible for any Windows Registry, Service, Policy, Power Plan, Network, or manual BIOS/UEFI changes you apply. Always create a Windows System Restore Point and back up critical data before applying system optimizations.
+
+2. PRIVACY POLICY (ZERO TELEMETRY)
+- ROBO Tweaks runs 100% locally on your Windows PC.
+- We do NOT collect, store, track, or transmit personal information, hardware serials, usage analytics, or crash telemetry.
+- Network connections occur ONLY when you explicitly trigger live Ping/Latency diagnostics, Driver/PawnIO checks, or click an external link.
+- Any unhandled error details are written locally only to %LOCALAPPDATA%\ROBO Tweaks\crash.log.
+
+3. HARDWARE & BIOS DISCLAIMER
+- CPU/RAM temperature sensors on desktop motherboards use LibreHardwareMonitorLib and the optional signed PawnIO driver (namazso.PawnIO).
+- BIOS Optimization Center provides read-only firmware detection and manual motherboard menu guidance; it never flashes or directly writes motherboard NVRAM/BIOS settings.
+- ROBO Tweaks is an independent utility and is not affiliated with Microsoft, AMD, Intel, NVIDIA, ASUS, MSI, Gigabyte, or ASRock.
